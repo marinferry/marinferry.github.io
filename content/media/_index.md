@@ -43,7 +43,7 @@ type: page
 
 - **[Malnutrition: une bataille qu'on aurait pu gagner](https://www.youtube.com/watch?v=M2DRvDHYDYw&t=1199s)**<br>
   *Talk #4 MSF Frontlines (December 2026)* Médecins sans frontières<br>
-  (44 minutes)<br>
+  (47 minutes)<br>
 
 - **[Crise de la dette: histoire (et leçons) de l'annulation](https://www.radiofrance.fr/franceculture/podcasts/entendez-vous-l-eco/crise-de-la-dette-histoire-et-lecons-de-l-annulation-4335138)**<br>
   *Entendez-vous l'éco (September 2026)* France-Culture<br>
